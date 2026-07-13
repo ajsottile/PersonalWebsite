@@ -1,0 +1,82 @@
+<svg viewBox="-100 -70 1000 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ClearShelf animated logo">
+<defs>
+  <!-- gap cuts: each lower layer is masked by the layer above, expanded to leave a clean gap -->
+  <mask id="mMid" maskUnits="userSpaceOnUse" x="-100" y="-70" width="1000" height="1000">
+    <rect x="-100" y="-70" width="1000" height="1000" fill="#fff"/>
+    <path d="M400 330 L650 430 L400 530 L150 430 Z" fill="#000" stroke="#000" stroke-width="78" stroke-linejoin="round"/>
+  </mask>
+  <mask id="mBot" maskUnits="userSpaceOnUse" x="-100" y="-70" width="1000" height="1000">
+    <rect x="-100" y="-70" width="1000" height="1000" fill="#fff"/>
+    <path d="M400 430 L650 530 L400 630 L150 530 Z" fill="#000" stroke="#000" stroke-width="78" stroke-linejoin="round"/>
+  </mask>
+</defs>
+<style>
+  :root{ --navy:#1C3A5A; --teal:#16A69A; --tide:#0F7B72; --green:#71CE93; }
+  .orbit-spin{ transform-origin:400px 430px; animation:spin 26s linear infinite; }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+
+  /* fill-mode:both + explicit from keyframes so frame capture can scrub reliably */
+  .arc{ stroke-dasharray:1; stroke-dashoffset:1; animation:draw 1s .15s cubic-bezier(.4,0,.2,1) both; }
+  @keyframes draw{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
+
+  .fork{ opacity:0; transform:translateY(-46px); animation:dropin .7s .75s cubic-bezier(.2,1.4,.3,1) both; }
+  @keyframes dropin{ from{ opacity:0; transform:translateY(-46px); } to{ opacity:1; transform:translateY(0); } }
+
+  .shelf{ animation:bob 6s 2.4s ease-in-out infinite; }
+  @keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-8px);} }
+
+  .layer{ opacity:0; transform:translateY(60px); }
+  .l3{ animation:rise .65s .25s cubic-bezier(.2,.9,.3,1) both; }
+  .l2{ animation:rise .65s .45s cubic-bezier(.2,.9,.3,1) both; }
+  .l1{ animation:rise .65s .65s cubic-bezier(.2,.9,.3,1) both; }
+  @keyframes rise{ from{ opacity:0; transform:translateY(60px); } to{ opacity:1; transform:translateY(0); } }
+
+  .dot{ transform-box:fill-box; transform-origin:center; transform:scale(0); animation:pop .5s cubic-bezier(.2,1.6,.4,1) both; }
+  .d1{animation-delay:1.05s} .d2{animation-delay:1.17s} .d3{animation-delay:1.29s} .d4{animation-delay:1.41s} .d5{animation-delay:1.53s}
+  @keyframes pop{ from{ transform:scale(0); } to{ transform:scale(1); } }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation:none !important; }
+    .arc{ stroke-dashoffset:0; } .fork,.layer{ opacity:1; transform:none; } .dot{ transform:scale(1); }
+  }
+</style>
+
+<!-- orbit ring + satellite dots (r=420 clears the navy arc with ~23px gap) -->
+<g class="orbit-spin">
+  <circle cx="400" cy="430" r="420" fill="none" stroke="var(--tide)" stroke-width="9"
+          stroke-linecap="round" stroke-dasharray="120 46" opacity=".9"/>
+  <circle class="dot d1" cx="54" cy="191" r="31" fill="var(--tide)"/>
+  <circle class="dot d2" cx="746" cy="191" r="31" fill="var(--tide)"/>
+  <circle class="dot d3" cx="-8" cy="531" r="31" fill="var(--green)"/>
+  <circle class="dot d4" cx="808" cy="531" r="31" fill="var(--green)"/>
+  <circle class="dot d5" cx="400" cy="850" r="33" fill="var(--navy)"/>
+</g>
+
+<!-- top arc -->
+<path class="arc" pathLength="1"
+      d="M 296 396 A 182 182 0 1 1 504 396"
+      fill="none" stroke="var(--navy)" stroke-width="54" stroke-linecap="round"/>
+
+<!-- fork -->
+<g class="fork" fill="var(--navy)">
+  <rect x="362" y="118" width="17" height="74" rx="8.5"/>
+  <rect x="391" y="112" width="17" height="80" rx="8.5"/>
+  <rect x="420" y="118" width="17" height="74" rx="8.5"/>
+  <path d="M362 176 h76 q6 0 6 8 l-8 44 q-2 12 -14 12 h-44 q-12 0 -14 -12 l-8 -44 q-2 -8 6 -8 z"/>
+  <rect x="387" y="222" width="26" height="112" rx="12"/>
+</g>
+
+<!-- shelf: three identical flat diamonds, lower ones masked behind the one above -->
+<g class="shelf" stroke-linejoin="round">
+  <g mask="url(#mBot)">
+    <path class="layer l3" fill="var(--navy)" stroke="var(--navy)" stroke-width="34"
+          d="M400 530 L650 630 L400 730 L150 630 Z"/>
+  </g>
+  <g mask="url(#mMid)">
+    <path class="layer l2" fill="var(--tide)" stroke="var(--tide)" stroke-width="34"
+          d="M400 430 L650 530 L400 630 L150 530 Z"/>
+  </g>
+  <path class="layer l1" fill="var(--teal)" stroke="var(--teal)" stroke-width="34"
+        d="M400 330 L650 430 L400 530 L150 430 Z"/>
+</g>
+</svg>

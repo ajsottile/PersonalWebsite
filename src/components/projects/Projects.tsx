@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import ProjectCard from "./ProjectCard";
+import ProductDemo from "./ProductDemo";
 import { PROJECTS } from "@/data/resume";
 
 export default function Projects() {
@@ -14,7 +15,7 @@ export default function Projects() {
           viewport={{ once: true }}
           className="mb-4 text-center text-3xl font-bold text-navy md:text-4xl"
         >
-          Side Projects
+          Products I&apos;ve Built
         </motion.h2>
         <motion.p
           initial={{ opacity: 0 }}
@@ -23,14 +24,16 @@ export default function Projects() {
           transition={{ delay: 0.2 }}
           className="mb-12 text-center text-near-black/50"
         >
-          Personal projects built on nights and weekends
+          Live products spanning sports analytics, restaurant compliance, and AI-native operations
         </motion.p>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="mb-20 grid gap-6 md:grid-cols-3">
           {PROJECTS.map((project, i) => (
             <ProjectCard key={project.name} project={project} index={i} />
           ))}
         </div>
+
+        <ProductDemo />
       </div>
     </section>
   );

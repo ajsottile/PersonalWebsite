@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Private resume source (contains PII)
+Anthony_Sottile_Resume_2.docx
+*.mov

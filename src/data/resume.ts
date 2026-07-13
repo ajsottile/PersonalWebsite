@@ -26,8 +26,8 @@ export interface Project {
   name: string;
   description: string;
   techStack: string[];
-  githubUrl: string;
-  icon: string;
+  websiteUrl: string;
+  logo: string;
 }
 
 export interface StatItem {
@@ -46,33 +46,51 @@ export const STATS: StatItem[] = [
 
 export const EXPERIENCES: Experience[] = [
   {
+    id: "products",
+    company: "Shucker & ClearShelf",
+    location: "Chicago, IL",
+    roles: [
+      {
+        title: "Founder",
+        dateRange: "2025 – Present",
+        bullets: [
+          "Co-founded Shucker (shucker.io), a shellfish compliance platform that turns regulatory workflows into a daily rhythm—scan, log, alert, and prove it at inspection time—built for fast-moving restaurant teams.",
+          "Co-founded ClearShelf (clearshelf.net), an AI-native restaurant operations platform spanning mobile compliance capture, agentic shift reporting, and an orchestration layer across POS and legacy back-office systems.",
+          "Designed and shipped end-to-end product experiences—from mobile capture UX to backend orchestration—serving restaurant operators with real-time compliance and operations tooling.",
+        ],
+      },
+    ],
+  },
+  {
     id: "tidi",
-    company: "TIDI Products – The Jordan Company",
+    company: "TIDI Products – The Jordan Company (PE)",
     location: "Chicago, IL / Remote",
     roles: [
       {
         title: "Senior Data Engineer",
         dateRange: "August 2025 – Present",
         bullets: [
-          "Led enterprise BI strategy and vendor due diligence, selecting and architecting Microsoft Fabric as the company's analytics platform; designed medallion data architecture integrating 15+ sources (IBM Db2 ERP, Salesforce, EDI) into a governed foundation supporting 30+ executive dashboards.",
-          "Partner with Finance, Sales, and Supply Chain leadership to transform complex business challenges—including multi-tier distributor/end-user relationships, GPO contract structures, and manufacturing cost allocation—into scalable data products that drive enterprise decision-making.",
-          "Architected the company's first custom BI portal (Node.js, React, GraphQL) and MCP server with OpenAI integration, enabling executives to access dashboards, KPIs, and natural-language lakehouse queries through a unified, governed interface.",
-          "Deliver near real-time sales reporting and P&L dashboards for C-suite and board members by building PySpark/Spark SQL pipelines with optimized partitioning strategies, accelerating batch performance 8× and enabling daily refresh of financial analytics.",
-          "Own Customer MDM strategy: built deduplication pipelines that flag tracing agreement locations for reporting exclusion, automate GPO roster audits, and manage customer master merges—mitigating 2-3% chargeback leakage and saving finance teams 10-20 hours/month on data cleaning through batch LLM processing.",
-          "Built AI-powered sales tools used by 50+ reps: penetration report generators combining Salesforce and lakehouse data, voice agents that conduct post-meeting interviews and parse results to Salesforce, and custom GPTs for whitespace analysis, visit planning, and 30/60/90 day territory strategies—saving reps 4-5 hours/week. Deployed contract query engine over 100+ vectorized agreements enabling pricing teams to search terms, tracing fees, and SKU restrictions (previously manual PDF searches), supporting audit prep and contract renewals.",
-          "Define unified KPI frameworks and establish data integrity standards with SLAs across departments; deliver 30+ self-serve dashboards with consistent metric definitions enabling cross-functional teams to make data-driven decisions independently.",
+          "Selected to lead enterprise re-platforming from Microsoft Fabric to Databricks following CDTO strategy shift; architected greenfield environment end-to-end—security, networking, JDBC connectivity to SQL warehouses and IBM DB2, Lakeflow Connect for Salesforce, and Lakehouse Federation preserving access to critical Fabric assets during migration.",
+          "Architected the company's first custom BI portal (Node.js, React, GraphQL) with integrated MCP server and natural-language lakehouse queries; re-platformed as a Databricks App, sustaining executive access to dashboards and KPIs through the migration.",
+          "Designed portal analytics products that uncovered hidden profit drivers: APA/SPA reporting quantifying true profitability of sensor and alarm giveaway programs, and a fabric utilization analysis revealing 80% of lead-apron orders used just 30 of 180 catalog designs—driving SKU rationalization.",
+          "Built dynamic, config-driven source-to-bronze ingestion framework using Databricks Asset Bundles, Auto Loader, and CDC with parallelized DB2 extraction via RRN-bounded partitioned reads; cut ingestion runtime 44% (90→50 min) across 36 tables and improved query performance with Liquid Clustering.",
+          "Re-engineered customer and product master data pipelines to power a custom MDM solution piloted with Databricks; deployed Lakebase Postgres backend supporting CRUD, entity resolution, and survivorship workflows—consolidating the golden-record customer base from 370K to 350K, mitigating 2–3% chargeback leakage, and avoiding $120–180K/year in third-party MDM licensing.",
+          "Productionized GenAI semantic matching using Databricks Vector Search, embedding endpoints, and MLflow-managed clustering models with human-in-the-loop review—eliminating 40 hours/month of manual match/merge work for data and finance teams.",
+          "Rolled out Unity AI Gateway for centralized governance and observability across 10 LLM endpoints, plus domain-specific Genie spaces (Sales, Marketing, Finance, Ops, NPD) serving 300–400 monthly active enterprise users with natural-language lakehouse access.",
+          "Accelerated AI-assisted development: propagated DB2 catalog metadata into Delta column comments to improve Genie accuracy and LLM lineage context, and built an Azure DevOps MCP server enabling copilot agents to take teams from requirements to development-ready backlogs in under a day.",
+          "Migrated customer, product, and sales domains into Databricks and launched a sales & profitability suite for Finance—variance to budget, forecast, and prior year with price-volume-mix analysis—plus an “NPD Launches” feature tracking pre/post-launch SKU and customer performance across 50 product launches.",
+          "Previously led enterprise BI strategy and Microsoft Fabric platform build: designed medallion architecture integrating 15+ sources supporting 30+ executive dashboards, with PySpark/Spark SQL pipelines accelerating batch performance 8× for daily C-suite and board P&L reporting.",
+          "Built AI-powered sales tools used by 50+ reps—penetration report generators, voice agents parsing post-meeting interviews to Salesforce, and custom GPTs for whitespace and territory planning—saving reps 4–5 hours/week; deployed contract query engine over 100+ vectorized agreements for pricing and audit teams.",
         ],
       },
       {
-        title: "Data Engineer (DP 600) / Data Scientist",
+        title: "Data Engineer (DP-600) / Data Scientist",
         dateRange: "April 2024 – July 2025",
         bullets: [
-          "Led greenfield build of the company's first enterprise data platform from scratch, architecting storage and compute layers, establishing foundational data products and standardized ETL pipelines across 15+ legacy systems (IBM Db2, AS/400, Salesforce).",
-          "Developed and optimized PySpark/Spark SQL ELT pipelines leveraging distributed computing and Delta Lake (Parquet) storage, reducing legacy data refresh from 6+ hours to under 45 minutes and enabling daily executive reporting previously impossible with batch constraints.",
+          "Led greenfield build of the company's first enterprise data platform, architecting storage and compute layers and standardized ETL pipelines across 15+ legacy systems (IBM DB2, AS/400, Salesforce).",
+          "Developed and optimized PySpark/Spark SQL ELT pipelines leveraging Delta Lake (Parquet) storage, reducing legacy data refresh from 6+ hours to under 45 minutes and enabling daily executive reporting previously impossible with batch constraints.",
           "Designed canonical datasets and conformed star-schema models for financial and commercial analytics (Gross Margin, SG&A, Pricing, Product Mix), surfacing $3M+ in new opportunities within the first two quarters of launch.",
-          "Automated GPO roster and customer data ingestion using async I/O, web scraping, and REST APIs—integrating external healthcare datasets to expand the analyzable customer universe to 2M+ records.",
-          "Partnered with Finance, Marketing, and Operations stakeholders to translate initial reporting requirements into Power BI dashboards, establishing the analytics foundation later scaled company-wide.",
-          "Implemented CI/CD workflows integrating Fabric with GitHub and Azure DevOps for version control, automated testing, and multi-environment deployments (dev/test/prod).",
+          "Automated GPO roster and customer data ingestion using async I/O, web scraping, and REST APIs, expanding the analyzable customer universe to 2M+ records; implemented CI/CD workflows with GitHub and Azure DevOps for multi-environment deployments (dev/test/prod).",
         ],
       },
     ],
@@ -86,10 +104,9 @@ export const EXPERIENCES: Experience[] = [
         title: "Deal Advisory & Strategy Analytics Associate",
         dateRange: "June 2021 – August 2021 / July 2022 – April 2024",
         bullets: [
-          "Led development of a digital command center for a $20B utility company; integrated SAP business warehouses into PowerBI delivering C-suite dashboards for capital spending, workforce productivity, and project delivery KPIs.",
-          "Built Core Schedules, an automated M&A due diligence product using PowerBI REST APIs and Databricks—cutting insurance/payments deal report generation from hours to minutes.",
-          "Managed big data integration across 100+ entities using Alteryx and Databricks for insurance M&A deals representing $3–$30B in premiums; engineered PowerBI dashboards and Excel schedules for price-volume, customer segmentation, stratification, lifetime value, NLE, and retention analysis across 2–50M transactional records.",
-          "Facilitated cross-functional collaboration between data engineering and financial due diligence teams, translating business requirements into ad hoc technical solutions for 5 M&A transactions (3 buyside, 2 sellside) valued over $1B.",
+          "Led development of a digital command center for a $20B utility company, integrating SAP business warehouses into Power BI to deliver C-suite dashboards for capital spending, workforce productivity, and project delivery KPIs.",
+          "Built Core Schedules, an automated M&A due diligence product using Power BI REST APIs and Databricks—cutting insurance/payments deal report generation from hours to minutes.",
+          "Managed big data integration across 100+ entities using Alteryx and Databricks for insurance M&A deals representing $3–30B in premiums; engineered dashboards and analyses across 2–50M transactional records supporting 5 transactions valued over $1B.",
         ],
       },
     ],
@@ -103,8 +120,7 @@ export const EXPERIENCES: Experience[] = [
         title: "Founder & Solutions Architect",
         dateRange: "July 2022 – April 2024",
         bullets: [
-          "Founded CloudHack, a sports analytics SaaS serving 2 D1 college teams; architected data pipelines ingesting player performance and statistical data at scale, delivering predictive insights via Azure, Databricks, and PowerBI that contributed to a 34-23-1 record and our client's first 30-win season since 2015.",
-          "Architected end-to-end data infrastructure on Databricks and PostgreSQL: built dbt transformation models and PySpark ETL from FTP/NCAA sources to Azure Blob Storage, integrated OpenAI API for personalized coaching insights, and designed canonical datasets powering interactive dashboards.",
+          "Founded CloudHack, a sports analytics SaaS serving 2 D1 college teams; architected end-to-end pipelines (Databricks, dbt, PySpark, PostgreSQL, Azure) with OpenAI-powered coaching insights, contributing to a 34-23-1 record and the client's first 30-win season since 2015.",
         ],
       },
     ],
@@ -118,7 +134,7 @@ export const EXPERIENCES: Experience[] = [
         title: "Director of Analytics / Student Manager",
         dateRange: "January 2019 – June 2022",
         bullets: [
-          "Led student analytics team processing high-frequency Trackman player tracking data (velocity, spin rate, positional metrics) for 55 games; built automated data pipelines and self-serve dashboards enabling coaches to analyze player performance in real-time.",
+          "Led student analytics team processing high-frequency Trackman player tracking data (velocity, spin rate, positional metrics) for 55 games; built automated pipelines and self-serve dashboards enabling coaches to analyze player performance in real time.",
         ],
       },
     ],
@@ -126,68 +142,73 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const SKILLS: Skill[] = [
-  { name: "Python", category: "Languages", usedAt: ["tidi", "cloudhack", "kpmg"] },
-  { name: "SQL", category: "Languages", usedAt: ["tidi", "kpmg", "cloudhack", "usc"] },
-  { name: "TypeScript", category: "Languages", usedAt: ["tidi"] },
-  { name: "JavaScript", category: "Languages", usedAt: ["tidi"] },
-  { name: "KQL", category: "Languages", usedAt: ["tidi"] },
+  { name: "Python", category: "Languages", usedAt: ["tidi", "cloudhack", "kpmg", "products"] },
+  { name: "SQL", category: "Languages", usedAt: ["tidi", "kpmg", "cloudhack", "usc", "products"] },
+  { name: "TypeScript", category: "Languages", usedAt: ["tidi", "products"] },
+  { name: "JavaScript", category: "Languages", usedAt: ["tidi", "products"] },
   { name: "PySpark", category: "Data Engineering", usedAt: ["tidi", "cloudhack"] },
   { name: "Spark SQL", category: "Data Engineering", usedAt: ["tidi"] },
   { name: "Delta Lake / Parquet", category: "Data Engineering", usedAt: ["tidi"] },
+  { name: "Databricks", category: "Data Engineering", usedAt: ["tidi", "kpmg", "cloudhack"] },
+  { name: "Unity Catalog", category: "Data Engineering", usedAt: ["tidi"] },
   { name: "Microsoft Fabric", category: "Data Engineering", usedAt: ["tidi"] },
-  { name: "Databricks", category: "Data Engineering", usedAt: ["kpmg", "cloudhack"] },
-  { name: "Eventhouse", category: "Data Engineering", usedAt: ["tidi"] },
-  { name: "Airflow", category: "Data Engineering", usedAt: ["tidi"] },
   { name: "dbt", category: "Data Engineering", usedAt: ["cloudhack"] },
-  { name: "PostgreSQL", category: "Data Engineering", usedAt: ["tidi", "cloudhack"] },
+  { name: "Airflow", category: "Data Engineering", usedAt: ["tidi"] },
+  { name: "PostgreSQL", category: "Data Engineering", usedAt: ["tidi", "cloudhack", "products"] },
   { name: "SQL Server", category: "Data Engineering", usedAt: ["tidi", "kpmg"] },
   { name: "Snowflake", category: "Data Engineering", usedAt: [] },
   { name: "Azure Data Factory", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "Docker", category: "Cloud & DevOps", usedAt: ["tidi"] },
+  { name: "Docker", category: "Cloud & DevOps", usedAt: ["tidi", "products"] },
   { name: "Kubernetes", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "CI/CD", category: "Cloud & DevOps", usedAt: ["tidi"] },
+  { name: "CI/CD", category: "Cloud & DevOps", usedAt: ["tidi", "products"] },
   { name: "Azure DevOps", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "Git / GitHub", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack"] },
+  { name: "Git / GitHub", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack", "products"] },
   { name: "AWS S3", category: "Cloud & DevOps", usedAt: ["tidi"] },
   { name: "Azure Blob Storage", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack"] },
-  { name: "OpenAI API", category: "AI & ML", usedAt: ["tidi", "cloudhack"] },
-  { name: "LangChain", category: "AI & ML", usedAt: ["tidi"] },
+  { name: "OpenAI API", category: "AI & ML", usedAt: ["tidi", "cloudhack", "products"] },
+  { name: "MCP", category: "AI & ML", usedAt: ["tidi"] },
+  { name: "Vector Search", category: "AI & ML", usedAt: ["tidi"] },
+  { name: "MLflow", category: "AI & ML", usedAt: ["tidi"] },
+  { name: "Genie", category: "AI & ML", usedAt: ["tidi"] },
   { name: "Azure AI Search", category: "AI & ML", usedAt: ["tidi"] },
-  { name: "RAG", category: "AI & ML", usedAt: ["tidi"] },
+  { name: "RAG", category: "AI & ML", usedAt: ["tidi", "products"] },
   { name: "Power BI", category: "Visualization", usedAt: ["tidi", "kpmg", "cloudhack", "usc"] },
   { name: "Tableau", category: "Visualization", usedAt: ["kpmg"] },
-  { name: "React", category: "Visualization", usedAt: ["tidi"] },
-  { name: "Node.js", category: "Visualization", usedAt: ["tidi"] },
+  { name: "React", category: "Visualization", usedAt: ["tidi", "products"] },
+  { name: "Node.js", category: "Visualization", usedAt: ["tidi", "products"] },
   { name: "GraphQL", category: "Visualization", usedAt: ["tidi"] },
 ];
 
 export const PROJECTS: Project[] = [
   {
-    name: "ClawBot Deploy",
-    description: "One-click OpenClaw deployment platform. Deploy your personal AI assistant to Azure in minutes with a premium SaaS dashboard.",
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Azure"],
-    githubUrl: "https://github.com/ajsottile/clawdbot-deploy",
-    icon: "rocket",
+    name: "CloudHack",
+    description:
+      "Sports analytics SaaS for D1 college teams—end-to-end pipelines, OpenAI coaching insights, and interactive dashboards that helped drive a first 30-win season since 2015.",
+    techStack: ["Databricks", "dbt", "PySpark", "PostgreSQL", "Azure", "OpenAI", "Power BI"],
+    websiteUrl: "https://www.cloudhack.ai/",
+    logo: "/CloudHackLogo.png",
   },
   {
-    name: "CloudHack Bets",
-    description: "AI-powered betting analytics platform with real-time arbitrage detection, Kelly Criterion sizing, and an LLM mathematician chat.",
-    techStack: ["Python", "Streamlit", "FastAPI", "OpenAI", "SQLite"],
-    githubUrl: "https://github.com/ajsottile/cloudhack-bets",
-    icon: "trending-up",
+    name: "Shucker",
+    description:
+      "Shellfish compliance platform for restaurant teams—scan, log, alert, and prove it at inspection time with a playful UX and precision ops workflows.",
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "AI Agents"],
+    websiteUrl: "https://shucker.io",
+    logo: "/logo.png",
   },
   {
-    name: "CloudHack Lead App",
-    description: "AI-driven outreach CRM with autonomous agents that handle prospecting, follow-ups, and response classification via a Kanban pipeline.",
-    techStack: ["React", "Node.js", "Express", "SendGrid", "OpenAI"],
-    githubUrl: "https://github.com/ajsottile/CloudHackLeadApp",
-    icon: "users",
+    name: "ClearShelf",
+    description:
+      "AI-native restaurant operations platform: mobile compliance capture, agentic shift reporting, and orchestration across POS and legacy back-office systems.",
+    techStack: ["Next.js", "TypeScript", "AI Agents", "React Native", "PostgreSQL"],
+    websiteUrl: "https://clearshelf.net",
+    logo: "/clearshelf-logo-animated.svg",
   },
 ];
 
 export const EDUCATION = {
   school: "University of Southern California",
-  colleges: "Marshall School of Business / Viterbi School of Engineering",
+  colleges: "Marshall School of Business",
   degree: "B.S. Business Administration / Finance",
   minor: "Minor in Applied Analytics",
   gpa: "3.53",

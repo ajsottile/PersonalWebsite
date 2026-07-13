@@ -1,14 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
-import { ExternalLink, Rocket, TrendingUp, Users } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import type { Project } from "@/data/resume";
-
-const ICON_MAP: Record<string, React.ReactNode> = {
-  rocket: <Rocket className="h-8 w-8" />,
-  "trending-up": <TrendingUp className="h-8 w-8" />,
-  users: <Users className="h-8 w-8" />,
-};
 
 interface ProjectCardProps {
   project: Project;
@@ -16,9 +11,11 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ project, index }: ProjectCardProps) {
+  const isSvg = project.logo.endsWith(".svg");
+
   return (
     <motion.a
-      href={project.githubUrl}
+      href={project.websiteUrl}
       target="_blank"
       rel="noopener noreferrer"
       initial={{ opacity: 0, y: 30 }}
@@ -30,8 +27,23 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       style={{ perspective: "1000px" }}
     >
       <div className="mb-4 flex items-center justify-between">
-        <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-coral/10 text-coral transition-colors group-hover:bg-coral group-hover:text-white">
-          {ICON_MAP[project.icon]}
+        <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-xl bg-navy/95 p-2 transition-transform group-hover:scale-105">
+          {isSvg ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={project.logo}
+              alt={`${project.name} logo`}
+              className="h-full w-full object-contain"
+            />
+          ) : (
+            <Image
+              src={project.logo}
+              alt={`${project.name} logo`}
+              width={56}
+              height={56}
+              className="h-full w-full object-contain"
+            />
+          )}
         </div>
         <ExternalLink
           size={18}
