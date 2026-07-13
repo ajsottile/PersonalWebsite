@@ -19,7 +19,7 @@ export default function ProductDemo() {
             <img
               src="/clearshelf-logo-animated.svg"
               alt="ClearShelf logo"
-              className="h-12 w-12 rounded-xl bg-navy/95 p-1.5 object-contain"
+              className="h-12 w-12 object-contain"
             />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-coral">

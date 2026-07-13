@@ -27,7 +27,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       style={{ perspective: "1000px" }}
     >
       <div className="mb-4 flex items-center justify-between">
-        <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-xl bg-navy/95 p-2 transition-transform group-hover:scale-105">
+        <div className="flex h-16 w-16 items-center justify-center overflow-hidden transition-transform group-hover:scale-105">
           {isSvg ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -39,9 +39,9 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             <Image
               src={project.logo}
               alt={`${project.name} logo`}
-              width={56}
-              height={56}
-              className="h-full w-full object-contain"
+              width={64}
+              height={64}
+              className="h-full w-full object-contain mix-blend-multiply"
             />
           )}
         </div>
