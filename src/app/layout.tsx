@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     siteName: "Anthony Sottile",
     images: [
       {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
+        url: "/image.png",
+        width: 3386,
+        height: 1642,
         alt: "Anthony Sottile | Senior Data Engineer",
       },
     ],
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Anthony Sottile | Senior Data Engineer",
     description:
       "Interactive portfolio showcasing enterprise data platforms, AI-powered analytics, and full-stack engineering work.",
-    images: ["/opengraph-image"],
+    images: ["/image.png"],
   },
 };
 
