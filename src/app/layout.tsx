@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.ajsottile.com"),
   title: "Anthony Sottile | Senior Data Engineer",
   description:
     "Interactive portfolio showcasing enterprise data platforms, AI-powered analytics, and full-stack engineering work.",
@@ -21,6 +22,23 @@ export const metadata: Metadata = {
     description:
       "Interactive portfolio showcasing enterprise data platforms, AI-powered analytics, and full-stack engineering work.",
     type: "website",
+    url: "https://www.ajsottile.com",
+    siteName: "Anthony Sottile",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Anthony Sottile | Senior Data Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Anthony Sottile | Senior Data Engineer",
+    description:
+      "Interactive portfolio showcasing enterprise data platforms, AI-powered analytics, and full-stack engineering work.",
+    images: ["/opengraph-image"],
   },
 };
 
