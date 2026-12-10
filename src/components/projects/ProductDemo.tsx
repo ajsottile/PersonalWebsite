@@ -17,8 +17,8 @@ export default function ProductDemo() {
           <div className="mb-4 flex items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/clearshelf-logo-animated.svg"
-              alt="ClearShelf logo"
+              src="/oro-logo.png"
+              alt="Oro logo"
               className="h-12 w-12 object-contain"
             />
             <div>
@@ -26,23 +26,24 @@ export default function ProductDemo() {
                 Product Demo
               </p>
               <h3 className="text-xl font-bold text-navy md:text-2xl">
-                ClearShelf in Action
+                Oro in Action
               </h3>
             </div>
           </div>
           <p className="mb-4 text-sm leading-relaxed text-near-black/70 md:text-base">
-            Watch how ClearShelf brings AI-native restaurant operations to life—mobile
-            compliance capture, agentic shift reporting, and orchestration across POS and
-            legacy back-office systems.
+            Oro is master data management native to Databricks. It lands every source,
+            from ERP and CRM to the spreadsheets in your inbox, then matches records with
+            exact rules, weighted scoring, vector search, and an AI judge, so stewards can
+            publish one trusted golden record per customer.
           </p>
           <a
-            href="https://clearshelf.net"
+            href="https://oro-site-lovat.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-coral px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-coral-dark"
           >
             <Play size={16} />
-            Visit clearshelf.net
+            Visit Oro
           </a>
         </div>
 
@@ -51,10 +52,11 @@ export default function ProductDemo() {
             controls
             playsInline
             preload="metadata"
+            poster="/oro-demo-poster.jpg"
             className="aspect-video w-full bg-navy"
-            aria-label="ClearShelf product demo video"
+            aria-label="Oro product demo video"
           >
-            <source src="/clearshelf-demo.mp4" type="video/mp4" />
+            <source src="/oro-demo.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>

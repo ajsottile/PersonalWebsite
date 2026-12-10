@@ -4,11 +4,11 @@ Contact: anthonysottile8@gmail.com • linkedin.com/in/anthonysottile
 
 EXPERIENCE
 
-SHUCKER & CLEARSHELF | Chicago, IL
+SHUCKER & ORO | Chicago, IL
 Founder | 2025 – Present
 - Co-founded Shucker (shucker.io), a shellfish compliance platform that turns regulatory workflows into a daily rhythm—scan, log, alert, and prove it at inspection time—built for fast-moving restaurant teams.
-- Co-founded ClearShelf (clearshelf.net), an AI-native restaurant operations platform spanning mobile compliance capture, agentic shift reporting, and an orchestration layer across POS and legacy back-office systems.
-- Designed and shipped end-to-end product experiences—from mobile capture UX to backend orchestration—serving restaurant operators with real-time compliance and operations tooling.
+- Built Oro (oro-site-lovat.vercel.app), master data management native to Databricks: ingests ERP, CRM, EDI, SFTP, and emailed files into one schema, then matches records through deterministic rules, probabilistic scoring, vector search, and an advise-only AI judge before stewards publish golden records.
+- Designed Oro's config-driven entity model (customers, products, suppliers, vendors) with survivorship, multi-level hierarchies, governed draft-to-publish workflows, and daily precision/recall/drift monitoring on Unity Catalog, Lakeflow, MLflow, Vector Search, and Lakebase.
 
 TIDI PRODUCTS – THE JORDAN COMPANY (PE) | Chicago, IL / Remote
 Senior Data Engineer | August 2025 – Present
@@ -64,7 +64,7 @@ PRODUCTS
 
 CloudHack (cloudhack.ai): Sports analytics SaaS for D1 college teams with Databricks pipelines, OpenAI coaching insights, and interactive dashboards.
 Shucker (shucker.io): Shellfish compliance platform—scan, log, alert, and prove it at inspection time for restaurant teams.
-ClearShelf (clearshelf.net): AI-native restaurant operations platform—mobile compliance capture, agentic shift reporting, and orchestration across POS and legacy back-office systems.
+Oro (oro-site-lovat.vercel.app): Master data management native to Databricks—one source of truth for customers, products, suppliers, and vendors, with explainable four-stage matching and steward review.
 
 INTERESTS
 

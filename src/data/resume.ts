@@ -47,7 +47,7 @@ export const STATS: StatItem[] = [
 export const EXPERIENCES: Experience[] = [
   {
     id: "products",
-    company: "Shucker & ClearShelf",
+    company: "Shucker & Oro",
     location: "Chicago, IL",
     roles: [
       {
@@ -55,8 +55,8 @@ export const EXPERIENCES: Experience[] = [
         dateRange: "2025 – Present",
         bullets: [
           "Co-founded Shucker (shucker.io), a shellfish compliance platform that turns regulatory workflows into a daily rhythm—scan, log, alert, and prove it at inspection time—built for fast-moving restaurant teams.",
-          "Co-founded ClearShelf (clearshelf.net), an AI-native restaurant operations platform spanning mobile compliance capture, agentic shift reporting, and an orchestration layer across POS and legacy back-office systems.",
-          "Designed and shipped end-to-end product experiences—from mobile capture UX to backend orchestration—serving restaurant operators with real-time compliance and operations tooling.",
+          "Built Oro, master data management native to Databricks: ingests ERP, CRM, EDI, SFTP, and emailed files into one schema, then matches records through deterministic rules, probabilistic scoring, vector search, and an advise-only AI judge before stewards publish golden records.",
+          "Designed Oro's config-driven entity model (customers, products, suppliers, vendors) with survivorship, multi-level hierarchies, governed draft-to-publish workflows, and daily precision/recall/drift monitoring on Unity Catalog, Lakeflow, MLflow, Vector Search, and Lakebase.",
         ],
       },
     ],
@@ -197,12 +197,12 @@ export const PROJECTS: Project[] = [
     logo: "/logo.png",
   },
   {
-    name: "ClearShelf",
+    name: "Oro",
     description:
-      "AI-native restaurant operations platform: mobile compliance capture, agentic shift reporting, and orchestration across POS and legacy back-office systems.",
-    techStack: ["Next.js", "TypeScript", "AI Agents", "React Native", "PostgreSQL"],
-    websiteUrl: "https://clearshelf.net",
-    logo: "/clearshelf-logo-animated.svg",
+      "Master data management native to Databricks: lands every source from ERP to emailed files, matches records with rules, scoring, vector search, and an AI judge, and publishes one trusted golden record.",
+    techStack: ["Databricks", "Unity Catalog", "Lakeflow", "MLflow", "Vector Search", "Lakebase"],
+    websiteUrl: "https://oro-site-lovat.vercel.app/",
+    logo: "/oro-logo.png",
   },
 ];
 
