@@ -4,11 +4,6 @@ Contact: anthonysottile8@gmail.com • linkedin.com/in/anthonysottile
 
 EXPERIENCE
 
-ORO | Chicago, IL
-Founder | 2025 – Present
-- Built Oro (oro-site-lovat.vercel.app), master data management native to Databricks: ingests ERP, CRM, EDI, SFTP, and emailed files into one schema, then matches records through deterministic rules, probabilistic scoring, vector search, and an advise-only AI judge before stewards publish golden records.
-- Designed Oro's config-driven entity model (customers, products, suppliers, vendors) with survivorship, multi-level hierarchies, governed draft-to-publish workflows, and daily precision/recall/drift monitoring on Unity Catalog, Lakeflow, MLflow, Vector Search, and Lakebase.
-
 TIDI PRODUCTS – THE JORDAN COMPANY (PE) | Chicago, IL / Remote
 Senior Data Engineer | August 2025 – Present
 - Lead strategic initiatives for the enterprise Databricks platform build following the move off Microsoft Fabric, spanning stakeholder communication, roadmap and architecture; designed the greenfield environment (security, networking, JDBC connectivity to SQL warehouses and IBM DB2, Lakeflow Connect for Salesforce, and Lakehouse Federation to keep critical Fabric assets available during migration).

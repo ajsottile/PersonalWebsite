@@ -46,21 +46,6 @@ export const STATS: StatItem[] = [
 
 export const EXPERIENCES: Experience[] = [
   {
-    id: "products",
-    company: "Oro",
-    location: "Chicago, IL",
-    roles: [
-      {
-        title: "Founder",
-        dateRange: "2025 – Present",
-        bullets: [
-          "Built Oro, master data management native to Databricks: ingests ERP, CRM, EDI, SFTP, and emailed files into one schema, then matches records through deterministic rules, probabilistic scoring, vector search, and an advise-only AI judge before stewards publish golden records.",
-          "Designed Oro's config-driven entity model (customers, products, suppliers, vendors) with survivorship, multi-level hierarchies, governed draft-to-publish workflows, and daily precision/recall/drift monitoring on Unity Catalog, Lakeflow, MLflow, Vector Search, and Lakebase.",
-        ],
-      },
-    ],
-  },
-  {
     id: "tidi",
     company: "TIDI Products – The Jordan Company (PE)",
     location: "Chicago, IL / Remote",
@@ -137,10 +122,10 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const SKILLS: Skill[] = [
-  { name: "Python", category: "Languages", usedAt: ["tidi", "cloudhack", "kpmg", "products"] },
-  { name: "SQL", category: "Languages", usedAt: ["tidi", "kpmg", "cloudhack", "usc", "products"] },
-  { name: "TypeScript", category: "Languages", usedAt: ["tidi", "products"] },
-  { name: "JavaScript", category: "Languages", usedAt: ["tidi", "products"] },
+  { name: "Python", category: "Languages", usedAt: ["tidi", "cloudhack", "kpmg"] },
+  { name: "SQL", category: "Languages", usedAt: ["tidi", "kpmg", "cloudhack", "usc"] },
+  { name: "TypeScript", category: "Languages", usedAt: ["tidi"] },
+  { name: "JavaScript", category: "Languages", usedAt: ["tidi"] },
   { name: "PySpark", category: "Data Engineering", usedAt: ["tidi", "cloudhack"] },
   { name: "Spark SQL", category: "Data Engineering", usedAt: ["tidi"] },
   { name: "Delta Lake / Parquet", category: "Data Engineering", usedAt: ["tidi"] },
@@ -149,28 +134,28 @@ export const SKILLS: Skill[] = [
   { name: "Microsoft Fabric", category: "Data Engineering", usedAt: ["tidi"] },
   { name: "dbt", category: "Data Engineering", usedAt: ["cloudhack"] },
   { name: "Airflow", category: "Data Engineering", usedAt: ["tidi"] },
-  { name: "PostgreSQL", category: "Data Engineering", usedAt: ["tidi", "cloudhack", "products"] },
+  { name: "PostgreSQL", category: "Data Engineering", usedAt: ["tidi", "cloudhack"] },
   { name: "SQL Server", category: "Data Engineering", usedAt: ["tidi", "kpmg"] },
   { name: "Snowflake", category: "Data Engineering", usedAt: [] },
   { name: "Azure Data Factory", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "Docker", category: "Cloud & DevOps", usedAt: ["tidi", "products"] },
+  { name: "Docker", category: "Cloud & DevOps", usedAt: ["tidi"] },
   { name: "Kubernetes", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "CI/CD", category: "Cloud & DevOps", usedAt: ["tidi", "products"] },
+  { name: "CI/CD", category: "Cloud & DevOps", usedAt: ["tidi"] },
   { name: "Azure DevOps", category: "Cloud & DevOps", usedAt: ["tidi"] },
-  { name: "Git / GitHub", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack", "products"] },
+  { name: "Git / GitHub", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack"] },
   { name: "AWS S3", category: "Cloud & DevOps", usedAt: ["tidi"] },
   { name: "Azure Blob Storage", category: "Cloud & DevOps", usedAt: ["tidi", "cloudhack"] },
-  { name: "OpenAI API", category: "AI & ML", usedAt: ["tidi", "cloudhack", "products"] },
+  { name: "OpenAI API", category: "AI & ML", usedAt: ["tidi", "cloudhack"] },
   { name: "MCP", category: "AI & ML", usedAt: ["tidi"] },
   { name: "Vector Search", category: "AI & ML", usedAt: ["tidi"] },
   { name: "MLflow", category: "AI & ML", usedAt: ["tidi"] },
   { name: "Genie", category: "AI & ML", usedAt: ["tidi"] },
   { name: "Azure AI Search", category: "AI & ML", usedAt: ["tidi"] },
-  { name: "RAG", category: "AI & ML", usedAt: ["tidi", "products"] },
+  { name: "RAG", category: "AI & ML", usedAt: ["tidi"] },
   { name: "Power BI", category: "Visualization", usedAt: ["tidi", "kpmg", "cloudhack", "usc"] },
   { name: "Tableau", category: "Visualization", usedAt: ["kpmg"] },
-  { name: "React", category: "Visualization", usedAt: ["tidi", "products"] },
-  { name: "Node.js", category: "Visualization", usedAt: ["tidi", "products"] },
+  { name: "React", category: "Visualization", usedAt: ["tidi"] },
+  { name: "Node.js", category: "Visualization", usedAt: ["tidi"] },
   { name: "GraphQL", category: "Visualization", usedAt: ["tidi"] },
 ];
 
