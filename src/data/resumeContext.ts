@@ -45,9 +45,9 @@ Honors: Dean's List, Cum Laude
 TECHNICAL SKILLS
 
 Languages: Python, SQL
-Data Engineering: Databricks (Unity Catalog, Genie, Metric Views, Asset Bundles, Auto Loader, Lakeflow Connect, Lakebase, Databricks Apps, MLflow, Vector Search), Microsoft Fabric, Delta Lake, PostgreSQL, SQL Server, IBM DB2, PySpark/Spark SQL, dbt, Airflow, Azure Data Factory
-Data Modeling & MDM: Conceptual, semantic, and dimensional modeling; customer master data management
-AI & ML: Embeddings, RAG, MCP, OpenAI API
+Data Engineering: Databricks (Unity Catalog, Genie One, Ontology, Metric Views, Asset Bundles, Auto Loader, Lakeflow Connect, Lakebase, Databricks Apps, MLflow, Vector Search), Microsoft Fabric, Delta Lake, PostgreSQL, SQL Server, IBM DB2, PySpark/Spark SQL, dbt, Airflow, Azure Data Factory
+Data Modeling & MDM: Conceptual, semantic, and dimensional modeling; Master Data Management (customer entity matching, golden records, hierarchies, steward workflows)
+AI & ML: Embeddings, RAG, MCP, OpenAI API, Genie One
 Cloud & DevOps: CI/CD, Git/GitHub, Azure DevOps, Docker, Azure, AWS
 Visualization: Power BI, Tableau
 
